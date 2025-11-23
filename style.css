@@ -1,0 +1,92 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #2f3640;
+}
+
+header {
+    background-color: #273c75;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.matrix-input-section, .operations-section, .result-section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.matrix-size-selector {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.matrix-container {
+    display: grid;
+    gap: 5px;
+    justify-content: start;
+}
+
+.matrix-container input {
+    width: 70px;
+    padding: 8px;
+    text-align: center;
+    font-size: 1rem;
+    border: 1px solid #dcdde1;
+    border-radius: 5px;
+}
+
+.operations-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.operations-buttons button {
+    padding: 10px 15px;
+    background-color: #bd4932;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.operations-buttons button:hover {
+    background-color: #4cd137;
+}
+
+.result-container {
+    padding: 15px;
+    min-height: 200px;
+    background-color: #f1f2f6;
+    border-radius: 5px;
+    font-family: monospace;
+    white-space: pre-wrap;
+    overflow-x: auto;
+    overflow-y: auto;
+    max-height: 400px;
+}

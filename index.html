@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Matrix Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Virtual Matrix Calculator</h1>
+    </header>
+
+    <main>
+        <section class="matrix-input-section">
+            <h2>Matrix Input</h2>
+            <div class="matrix-size-selector">
+                <label for="rows">Rows:</label>
+                <select id="rows">
+                    <option value="2">2</option>
+                    <option value="3" selected>3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+
+                <label for="cols">Columns:</label>
+                <select id="cols">
+                    <option value="2">2</option>
+                    <option value="3" selected>3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+
+                <label><input type="checkbox" id="augmented"> Augmented (Right-hand side)</label>
+
+                <button id="generateMatrix">Generate Matrix</button>
+            </div>
+
+            <div id="matrixContainer" class="matrix-container"></div>
+        </section>
+
+        <section class="operations-section">
+            <h2>Operations</h2>
+            <div class="operations-buttons">
+                <button id="rowSwapBtn">Row Swap</button>
+                <button id="rowScaleBtn">Row Scale</button>
+                <button id="rowReplaceBtn">Row Replace</button>
+                <button id="gaussianBtn">Gaussian Elimination</button>
+                <button id="gaussJordanBtn">Gauss-Jordan</button>
+                <button id="rankBtn">Rank</button>
+                <button id="solveBtn">Solve System</button>
+                <button id="exportPDFBtn">Export PDF</button>
+            </div>
+        </section>
+
+        <section class="result-section">
+            <h2>Result / Steps</h2>
+            <div id="resultContainer" class="result-container"></div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
